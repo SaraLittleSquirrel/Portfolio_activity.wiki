@@ -10,7 +10,7 @@ This repository serves the purpose of documenting my progress and solutions for 
 
 The repository follows a directory structure that separates portfolio activities by chapters:
 
-- [Chapter 1](#chapter-1-:-foundation-of-cybersecurity): Solutions and documentation for portfolio assignments in Chapter 1.
+- [Chapter 1](#chapter-1-foundation-of-cybersecurity): Solutions and documentation for portfolio assignments in Chapter 1.
 
 - [Chapter 2](#chapter-2): Solutions and documentation for portfolio assignments in Chapter 2.
 
