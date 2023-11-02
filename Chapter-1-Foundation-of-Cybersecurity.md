@@ -1,5 +1,3 @@
-#Chapter 1: Foundation of Cybersecurity
-
 ## Foundation of Cybersecurity
 
 In Chapter 1 of the Google Cybersecurity Certificate, I embarked on the foundational journey of the cybersecurity course. This chapter laid the groundwork and equipped me with the essential skills needed to prepare for an entry-level career in cybersecurity. I explored the core concepts and principles that form the basis of this exciting field, setting the stage for the rest of the certificate program.
