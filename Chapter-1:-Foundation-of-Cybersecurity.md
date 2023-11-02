@@ -1,4 +1,4 @@
-#chapter‐1‐foundation‐of‐cybersecurity
+# Chapter 1 Foundation of Cybersecurity
 
 ## Foundation of Cybersecurity
 
